@@ -3,13 +3,13 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://tresor-hontonnou.zone.id/#tresor",
+      "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor",
       "name": "Trésor HONTONNOU",
       "alternateName": [
         "Tresor562",
         "Tresor Hontonnou"
       ],
-      "url": "https://tresor-hontonnou.zone.id/",
+      "url": "https://tresor-hontonnou-portfolio-six.vercel.app/",
       "sameAs": [
         "https://github.com/Tresor562",
         "https://t.me/tresor20001"
@@ -30,7 +30,7 @@
         "https://t.me/thenexusorigin"
       ],
       "founder": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       }
     },
     {
@@ -51,7 +51,7 @@
       "applicationCategory": "BotApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -74,7 +74,7 @@
       "applicationCategory": "BotApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -96,7 +96,7 @@
       "applicationCategory": "BotApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -118,7 +118,7 @@
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -140,7 +140,7 @@
       "applicationCategory": "BotApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -162,7 +162,7 @@
       "applicationCategory": "GraphicsApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -184,7 +184,7 @@
       "applicationCategory": "GameApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
@@ -205,7 +205,7 @@
       "applicationCategory": "CommunicationApplication",
       "operatingSystem": "Telegram",
       "creator": {
-        "@id": "https://tresor-hontonnou.zone.id/#tresor"
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#tresor"
       },
       "publisher": {
         "@id": "https://nex-telegrambots.vercel.app/ecosystem#nextech"
