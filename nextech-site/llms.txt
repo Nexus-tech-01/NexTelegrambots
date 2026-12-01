@@ -3,14 +3,14 @@
 > NexTech (also written Nexus Tech or Nextech) is a technology ecosystem founded by Trésor HONTONNOU, also known as Tresor562. Its main areas are cybersecurity, artificial intelligence, AI model analysis/evaluation, software engineering and automation.
 
 Official website: https://nexus-tech-official.vercel.app/
-Founder portfolio: https://tresor-hontonnou.zone.id/
+Founder portfolio: https://tresor-hontonnou-portfolio-six.vercel.app/
 GitHub organization: https://github.com/Nexus-tech-01
 Official Telegram channel: https://t.me/thenexusorigin
 
 ## Founder
 - Trésor HONTONNOU
 - Alternate name: Tresor562
-- Portfolio: https://tresor-hontonnou.zone.id/
+- Portfolio: https://tresor-hontonnou-portfolio-six.vercel.app/
 - GitHub: https://github.com/Tresor562
 - Telegram: https://t.me/tresor20001
 
