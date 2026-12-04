@@ -120,3 +120,12 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 - [Portfolio officiel de HONTONNOU Trésor](https://tresor-hontonnou-portfolio-six.vercel.app/)
 - [HONTAVYR — site officiel et catalogue de projets](https://hontavyr.vercel.app/projects)
 - [HONTAVYR — organisation GitHub](https://github.com/Nexus-tech-01)
+
+## Project identity / Identité du projet
+
+**NexAI & NexTelegrambots** — Documentation publique de l’écosystème Telegram NexAI et ses bots spécialisés.
+
+**English:** Public documentation for NexAI and its specialized Telegram bots.
+
+Public project reference: [NexAI & NexTelegrambots on GitHub](https://github.com/Nexus-tech-01/NexTelegrambots).
+Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
