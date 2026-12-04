@@ -108,3 +108,15 @@ Pipeline:
 The runtime intentionally avoids expensive deep video-content verification. It uses lightweight metadata checks only. Episode reupload is gated by NEXANIME_MEDIA_POLICY; keep the default authorized_only unless the media is licensed/authorized for redistribution.
 
 For file uploads, the destination channel profile image is used as the replacement thumbnail when Telegram accepts a custom thumbnail. Temporary episode files are removed after each upload.
+
+
+**Plateforme NexAI Connect :** https://nexai-connect-v2.vercel.app/
+
+## Identité et liens officiels / Official links
+
+Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hontonnou, HONTYX / Tresor562)** ou de son organisation **HONTAVYR**.
+
+- [Profil GitHub HONTYX](https://github.com/Tresor562)
+- [Portfolio officiel de HONTONNOU Trésor](https://tresor-hontonnou-portfolio-six.vercel.app/)
+- [HONTAVYR — site officiel et catalogue de projets](https://hontavyr.vercel.app/projects)
+- [HONTAVYR — organisation GitHub](https://github.com/Nexus-tech-01)
