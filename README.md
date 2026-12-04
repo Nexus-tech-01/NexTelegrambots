@@ -129,3 +129,5 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 
 Public project reference: [NexAI & NexTelegrambots on GitHub](https://github.com/Nexus-tech-01/NexTelegrambots).
 Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
+
+**Official project reference / Présentation officielle :** [HONTAVYR — nexai](https://hontavyr.vercel.app/projects/nexai).
